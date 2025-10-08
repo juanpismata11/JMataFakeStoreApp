@@ -68,7 +68,7 @@ fun ProductDetailScreen(
             modifier = Modifier
                 .fillMaxSize()
                 .size(200.dp)
-                .background(Color.LightGray),
+                .background(Color.White ),
             contentAlignment = Alignment.Center
         ) {
             Column(
